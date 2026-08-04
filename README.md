@@ -654,3 +654,5 @@ Discord: <https://discord.gg/V4sAZ9XWpN>
 
 WeChat:
 <img src="assets/wechat.png" alt="WeChat group QR code" width="512">
+
+<!-- Testado com AutoPR: revisão automática de PRs via IA. -->
